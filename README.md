@@ -21,9 +21,8 @@
 ### AI & Full-Stack Engineer · Protaigé
 **2026 – September 2026**
 
-- **Sole architect of an AI marketing platform** that plans, creates and publishes campaigns.
-- **Designed Maia, an AI agent with ~366 tools,** working across web, WhatsApp, voice, email and Slack.
-- **Cut authentication time from ~15 seconds to ~350 ms,** and built model routing across Claude, OpenAI, Gemini and Cerebras with cost controls.
+- Worked on the team building an AI marketing platform that plans, creates and publishes campaigns.
+- The product runs on **Maia, an AI agent with ~366 tools,** working across web, WhatsApp, voice, email and Slack.
 
 ### Team Lead & Freelance Engineer
 **2022 – Present**
