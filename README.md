@@ -16,7 +16,6 @@
 - **Introduced AI development across the company.** Set the architecture standards for RAG, vector search and multi-model systems that later AI products were built on, and mentored engineers in using LLMs.
 - **Built WorkBot from zero to production.** It's a multi-tenant RAG platform with millions of embeddings, thousands of queries a day and 99.9% uptime.
 - **Core contributor to [Palgu](https://www.palgu.ai),** an engineering harness for AI coding agents. I work on its terminal agent, code indexing, Windows sandbox and security scanners.
-- **Took VoiceAgents from concept to live SaaS.** It turns a business's website into a working AI phone agent.
 
 ### AI & Full-Stack Engineer · Protaigé
 **2026 – September 2026**
@@ -89,6 +88,5 @@ From database and API to React interface, deployment, billing and monitoring.
 ## 🌍 Open source
 
 - **[council-review](https://github.com/usmanships/council-review):** my Claude Code plugin that has several AI models review the same code, then checks their findings.
-- **[Vezlo](https://github.com/vezlo):** contributor to an open-source RAG assistant platform, including its [server](https://github.com/vezlo/assistant-server) and [JavaScript SDK](https://github.com/vezlo/assistant-client-js).
 
 <p align="center"><br/><b>Most of my work is in private repositories.</b><br/>See the full case studies on <a href="https://usmancodes.netlify.app/">my portfolio</a>, or message me on <a href="https://www.linkedin.com/in/usmanshafaqat/">LinkedIn</a>.</p>
