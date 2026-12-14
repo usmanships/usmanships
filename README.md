@@ -1,99 +1,70 @@
 <h1 align="center">Muhammad Usman Shafaqat</h1>
-<p align="center"><b>Full-Stack &amp; AI/ML Engineer</b> · RAG · Multi-model LLM Agents · FastAPI · React</p>
+<p align="center"><b>Full-Stack &amp; AI Engineer</b> · AI agents · RAG · LLM infrastructure</p>
 <p align="center">
   <a href="https://usmancodes.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-06b6d4?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/usmanshafaqat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:m.usmanshafaqat@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/usmanshafaqat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 </p>
 
----
+I build AI products end to end, from agents, RAG pipelines and model routing to the React apps people use. I've been building software professionally since 2020, with 30+ projects across enterprise, freelance and personal work.
 
-### 👋 About
+- 🏢 Currently at **WorkHub**, working on **[Palgu](https://www.palgu.ai)**
+- 📍 Lahore, Pakistan
+- 🤝 Open to opportunities: remote, on-site or relocation
 
-Full-Stack & AI/ML Engineer with **5+ years** and **25+ shipped projects** across enterprise, freelance, and personal work. I build **agentic AI systems** end to end — from RAG pipelines and multi-model LLM orchestration to the polished React frontends on top.
+## Featured work
 
-- 🤖 **Agentic AI:** tool-calling agents (300+ tools in production), LangChain / LangGraph, MCP, multi-model orchestration & routing with cost governance, LLM-as-judge evaluation
-- 🧠 **AI/ML:** RAG pipelines, vector & semantic search over millions of embeddings, multi-provider LLMs (Claude / OpenAI / Gemini), AI media & voice (image/video gen, TTS/STT, voice agents)
-- ⚙️ **Backend:** FastAPI, Python, Node.js, Postgres/pgvector, Milvus, Celery, Docker
-- 🎨 **Frontend:** React, Next.js, TypeScript, Tailwind, Framer Motion
-- 🏢 Currently building enterprise AI platforms **@ WorkHub** — defining the company's RAG, vector-search and multi-model architecture standards
-- 📍 Lahore, Pakistan · **Open to opportunities** (remote / relocation)
+Most of my work is in private repositories. Case studies are on my **[portfolio](https://usmancodes.netlify.app/)**.
 
----
+| Project | What it does | Highlights |
+|---|---|---|
+| **[Palgu](https://www.palgu.ai)** | Engineering harness for AI coding agents, with model routing, budgets, review and audit | 9 AI providers, ~80% lower spend measured on a live workload |
+| **Protaigé** | AI copilot that plans, creates and publishes marketing campaigns | ~366 agent tools, 40+ integrations |
+| **WorkBot** | Turns company documents into AI assistants | Millions of embeddings, thousands of queries a day |
+| **Dubai Real Estate Platform** | AI-assisted property management for the Dubai market | Real-time property search, duplicate detection |
+| **WorkHub VoiceAgents** | AI agents that make and answer business phone calls | From website URL to live call in one self-serve flow |
+| **Architrust** *(team lead, in development)* | Makes scanned paper archives searchable with AI | Answers cite their sources, each tenant's data is isolated |
+| **AzughAI** *(team lead, in development)* | AI fashion stylist with visual search | Searches 4+ retailer catalogs, 5 languages |
 
-### 🛠️ Tech Stack
+**My recent work on Palgu**
+- Terminal coding agent: prompt and session features, a faster build mode, and checks that verify work before it's reported as done
+- Code indexing for TypeScript, JavaScript, PHP and Ruby projects
+- Windows support across the agent and desktop app, including a sandbox for the agent's shell commands
+- Security checks for generated code, covering injection flaws, leaked secrets and vulnerable dependencies
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+## Open source
 
----
+**[Vezlo](https://github.com/vezlo)**: a RAG assistant platform for developers. I've contributed to:
+- [assistant-server](https://github.com/vezlo/assistant-server): API server with vector search and multi-tenancy
+- [assistant-client-js](https://github.com/vezlo/assistant-client-js): JavaScript client SDK
 
-### 🚀 Projects
+## Tech stack
 
-> Most work is enterprise / client-owned (private repos). Full case studies with architecture & impact on my **[portfolio »](https://usmancodes.netlify.app/)**
+| | |
+|---|---|
+| **AI** | Claude, OpenAI, Gemini, LangChain, LangGraph, MCP, RAG, LLM evaluation |
+| **Backend** | Python, FastAPI, Django, Node.js, Celery |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
+| **Data** | PostgreSQL, pgvector, Milvus, Redis, MongoDB |
+| **Infrastructure** | Docker, AWS, CI/CD, Sentry |
 
-**Flagship**
-- **Protaigé** — Agentic AI marketing platform; *Maia* copilot (~366 tools) plans, generates & ships campaigns end to end. `FastAPI · React · Claude · Supabase`
+<details>
+<summary><b>More projects</b></summary>
 
-**WorkHub — Enterprise AI**
-- **WorkBot** — Enterprise RAG platform; Milvus vector search over millions of embeddings, 99.9% uptime. `FastAPI · LangChain · Milvus · pgvector`
-- **Dubai Real Estate Platform** — AI property management; Claude PDF→listing pipeline, AI lead scoring. `FastAPI · pgvector · React`
-- **MemoMind** — WhatsApp-based semantic personal-memory assistant. `Python · OpenAI · Whisper · Milvus`
-- **Competitor Search API** — AI market-intelligence REST platform. `FastAPI · Perplexity · PostgreSQL`
-- **Edrak** — Legal AI research & advisory; multi-model LLMs + legal web crawling. `FastAPI · GPT-4o · Claude · Scrapy`
+<br>
 
-**Freelance & Lead Engineering**
-- **Architrust** *(Team Lead)* — Multi-tenant document-intelligence; OCR → AI-queryable archives (national archives, Guinea). `FastAPI · OCR · React`
-- **AzughAI** *(Team Lead)* — AI fashion stylist; visual search (FashionSigLIP + Milvus) over live inventory. `Django · Milvus · React`
-- **Emily** *(Team Lead)* — AI cold-email & multi-channel outreach with human-in-the-loop review. `FastAPI · LangGraph · React`
-- **Gumtree Lead-Gen** *(Team Lead)* — Automated lead-gen from Gumtree; scraping + LLM vendor engagement. `FastAPI · Playwright`
-- **Kubee** *(Team Lead)* — Scraping + vendor outreach for a French marketplace; JA3/TLS anti-detection. `Python · curl_cffi · FastAPI`
-- **Revel** *(Team Lead)* — Mobile-first student-coaching platform; conversational auto-saving intake. `FastAPI · React · TypeScript`
-- **Auto Outreach Platform** — Large-scale marketplace scraping + AI vendor outreach, anti-bot evasion. `Python · FastAPI · Docker`
-- **Estateable** — AI real-estate investment analysis; Estateable Score + vector recommendations. `React · TypeScript · Vite`
-- **Restaurant Finance Platform** — AI receipt OCR, POS/accounting analytics, RAG assistant. `Next.js · Drizzle · Claude`
-- **KAMLINK** — Healthcare management; multi-org, medical staff & patient-care tracking. `Node · Express · PostgreSQL`
+- **ReachGenie**: AI sales outreach by email and voice, with automatic follow-ups and meeting booking
+- **Emily** *(team lead, in development)*: AI email and LinkedIn outreach with human review
+- **Edrak**: AI legal research and advisory platform
+- **MemoMind**: personal memory assistant on WhatsApp
+- **Competitor Search API**: AI market intelligence
+- **Estateable**: AI real estate investment analysis
+- **Restaurant Finance Platform**: receipt scanning, POS and accounting analytics
+- **AtomicPRD**: turns conversations into product requirements and development tasks
+- **Rodcast**: turns Reddit threads into produced podcasts
+- **Revel** *(team lead)*: student coaching and onboarding
+- **KAMLINK**: healthcare management
+- **WorkHub Connect, Admin and Scheduling**: business communication, administration and calendars
 
-**Coeus Solutions**
-- **WorkHub Connect** — Business voice/video + messaging platform. `React · PHP Symfony · AWS Chime`
-- **WorkHub Admin** — Central admin for the WorkHub ecosystem; Okta SSO. `React · PHP Symfony`
-- **WorkHub Scheduling** — Multi-calendar sync & meeting scheduling (Cronofy). `React · PHP Symfony · Redis`
-- **AtomicPRD** — AI zero→MVP; generates PRDs + atomic tasks from conversation. `FastAPI · Claude · React`
+[See all projects](https://usmancodes.netlify.app/)
 
-**Bravinn Technologies**
-- **Animatricks** — Cloud video-creation software (40% faster DB). `React · ASP.NET Core · Node`
-- **Logo Builder** — Cloud logo design tool; 100s concurrent users. `JavaScript · ASP.NET · EF`
-- **Academinator** — Multi-module school management system. `ASP.NET · EF · MSSQL`
-- **MockUp App** — Product mockup creator. `JavaScript · ASP.NET · EF`
-
-**Personal**
-- **Rodcast** — AI: Reddit → fully produced audio podcasts (script, TTS, cover art). `FastAPI · React · GPT-4o-mini · ElevenLabs`
-- **Screen Recording Extension** — Multi-source Chrome recorder. `JavaScript · WebRTC`
-- **Car Booking Platform** — Rental platform with responsive dashboard. `React · Node · MongoDB`
-- **Property Auction System** — Real-time property management & auctions. `React · Node · Socket.IO`
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UsmanShafaqat007&theme=tokyonight" alt="profile summary"/>
-</p>
-
----
-
-<p align="center">
-  <a href="https://usmancodes.netlify.app/">🌐 Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/usmanshafaqat/">💼 LinkedIn</a> ·
-  <a href="mailto:m.usmanshafaqat@gmail.com">✉️ Email</a>
-</p>
+</details>
